@@ -1,0 +1,1036 @@
+{
+  "banner": "SYNTHETIC DATA - generated test fixtures only; not real Bloomy curriculum items and not real student data.",
+  "dataset": {
+    "generator_weights": {
+      "gen-alpha": 0.5,
+      "gen-bravo": 1.0,
+      "gen-charlie": 1.0,
+      "gen-delta": 1.8
+    },
+    "n_items": 240,
+    "n_planted_items": 66,
+    "n_skills": 12,
+    "planted_counts": {
+      "answer_key_not_in_choices": 7,
+      "distractor_length_outlier": 10,
+      "duplicate_choices": 7,
+      "duplicate_prompt": 12,
+      "missing_explanation": 10,
+      "prerequisite_order_violation": 7,
+      "reading_level_outlier": 7,
+      "unknown_skill": 6
+    },
+    "planted_rates": {
+      "answer_key_not_in_choices": 0.03,
+      "distractor_length_outlier": 0.04,
+      "duplicate_choices": 0.03,
+      "duplicate_prompt": 0.05,
+      "missing_explanation": 0.04,
+      "prerequisite_order_violation": 0.03,
+      "reading_level_outlier": 0.03,
+      "unknown_skill": 0.025
+    }
+  },
+  "flagged_items": [
+    {
+      "findings": [
+        {
+          "check": "distractor_length_outlier",
+          "message": "correct answer is longest (95 chars vs mean distractor 24.7)",
+          "severity": "warn"
+        }
+      ],
+      "generator_id": "gen-bravo",
+      "item_id": "SYN-ITEM-0003",
+      "verdict": "pass"
+    },
+    {
+      "findings": [
+        {
+          "check": "missing_explanation",
+          "message": "no explanation for the answer key",
+          "severity": "warn"
+        }
+      ],
+      "generator_id": "gen-delta",
+      "item_id": "SYN-ITEM-0008",
+      "verdict": "pass"
+    },
+    {
+      "findings": [
+        {
+          "check": "distractor_length_outlier",
+          "message": "correct answer is longest (96 chars vs mean distractor 25.0)",
+          "severity": "warn"
+        }
+      ],
+      "generator_id": "gen-alpha",
+      "item_id": "SYN-ITEM-0010",
+      "verdict": "pass"
+    },
+    {
+      "findings": [
+        {
+          "check": "duplicate_choices",
+          "message": "choices repeat after normalization",
+          "severity": "block"
+        }
+      ],
+      "generator_id": "gen-delta",
+      "item_id": "SYN-ITEM-0022",
+      "verdict": "block"
+    },
+    {
+      "findings": [
+        {
+          "check": "missing_explanation",
+          "message": "no explanation for the answer key",
+          "severity": "warn"
+        }
+      ],
+      "generator_id": "gen-charlie",
+      "item_id": "SYN-ITEM-0023",
+      "verdict": "pass"
+    },
+    {
+      "findings": [
+        {
+          "check": "prerequisite_order_violation",
+          "message": "unit 4 is not after prerequisite(s) S04",
+          "severity": "block"
+        }
+      ],
+      "generator_id": "gen-charlie",
+      "item_id": "SYN-ITEM-0027",
+      "verdict": "block"
+    },
+    {
+      "findings": [
+        {
+          "check": "missing_explanation",
+          "message": "no explanation for the answer key",
+          "severity": "warn"
+        }
+      ],
+      "generator_id": "gen-alpha",
+      "item_id": "SYN-ITEM-0028",
+      "verdict": "pass"
+    },
+    {
+      "findings": [
+        {
+          "check": "duplicate_prompt",
+          "message": "prompt similarity 1.00 with SYN-ITEM-0026",
+          "severity": "block"
+        }
+      ],
+      "generator_id": "gen-charlie",
+      "item_id": "SYN-ITEM-0034",
+      "verdict": "block"
+    },
+    {
+      "findings": [
+        {
+          "check": "missing_explanation",
+          "message": "no explanation for the answer key",
+          "severity": "warn"
+        }
+      ],
+      "generator_id": "gen-delta",
+      "item_id": "SYN-ITEM-0036",
+      "verdict": "pass"
+    },
+    {
+      "findings": [
+        {
+          "check": "distractor_length_outlier",
+          "message": "correct answer is longest (96 chars vs mean distractor 26.0)",
+          "severity": "warn"
+        }
+      ],
+      "generator_id": "gen-bravo",
+      "item_id": "SYN-ITEM-0042",
+      "verdict": "pass"
+    },
+    {
+      "findings": [
+        {
+          "check": "missing_explanation",
+          "message": "no explanation for the answer key",
+          "severity": "warn"
+        }
+      ],
+      "generator_id": "gen-delta",
+      "item_id": "SYN-ITEM-0050",
+      "verdict": "pass"
+    },
+    {
+      "findings": [
+        {
+          "check": "unknown_skill",
+          "message": "skill 'S13' not in skill graph",
+          "severity": "block"
+        }
+      ],
+      "generator_id": "gen-bravo",
+      "item_id": "SYN-ITEM-0054",
+      "verdict": "block"
+    },
+    {
+      "findings": [
+        {
+          "check": "answer_key_not_in_choices",
+          "message": "answer key 'All of the above' not among choices",
+          "severity": "block"
+        }
+      ],
+      "generator_id": "gen-charlie",
+      "item_id": "SYN-ITEM-0055",
+      "verdict": "block"
+    },
+    {
+      "findings": [
+        {
+          "check": "distractor_length_outlier",
+          "message": "correct answer is longest (92 chars vs mean distractor 27.0)",
+          "severity": "warn"
+        }
+      ],
+      "generator_id": "gen-charlie",
+      "item_id": "SYN-ITEM-0065",
+      "verdict": "pass"
+    },
+    {
+      "findings": [
+        {
+          "check": "answer_key_not_in_choices",
+          "message": "answer key 'It defines a key' not among choices",
+          "severity": "block"
+        }
+      ],
+      "generator_id": "gen-charlie",
+      "item_id": "SYN-ITEM-0071",
+      "verdict": "block"
+    },
+    {
+      "findings": [
+        {
+          "check": "duplicate_choices",
+          "message": "choices repeat after normalization",
+          "severity": "block"
+        }
+      ],
+      "generator_id": "gen-delta",
+      "item_id": "SYN-ITEM-0072",
+      "verdict": "block"
+    },
+    {
+      "findings": [
+        {
+          "check": "missing_explanation",
+          "message": "no explanation for the answer key",
+          "severity": "warn"
+        }
+      ],
+      "generator_id": "gen-bravo",
+      "item_id": "SYN-ITEM-0075",
+      "verdict": "pass"
+    },
+    {
+      "findings": [
+        {
+          "check": "missing_explanation",
+          "message": "no explanation for the answer key",
+          "severity": "warn"
+        }
+      ],
+      "generator_id": "gen-charlie",
+      "item_id": "SYN-ITEM-0076",
+      "verdict": "pass"
+    },
+    {
+      "findings": [
+        {
+          "check": "reading_level_outlier",
+          "message": "reading proxy 29.9 > limit 18.0",
+          "severity": "warn"
+        }
+      ],
+      "generator_id": "gen-delta",
+      "item_id": "SYN-ITEM-0078",
+      "verdict": "pass"
+    },
+    {
+      "findings": [
+        {
+          "check": "answer_key_not_in_choices",
+          "message": "answer key 'All of the above' not among choices",
+          "severity": "block"
+        }
+      ],
+      "generator_id": "gen-delta",
+      "item_id": "SYN-ITEM-0079",
+      "verdict": "block"
+    },
+    {
+      "findings": [
+        {
+          "check": "unknown_skill",
+          "message": "skill 'ELA-THEME-v2' not in skill graph",
+          "severity": "block"
+        }
+      ],
+      "generator_id": "gen-delta",
+      "item_id": "SYN-ITEM-0080",
+      "verdict": "block"
+    },
+    {
+      "findings": [
+        {
+          "check": "duplicate_prompt",
+          "message": "prompt similarity 1.00 with SYN-ITEM-0052",
+          "severity": "block"
+        }
+      ],
+      "generator_id": "gen-bravo",
+      "item_id": "SYN-ITEM-0083",
+      "verdict": "block"
+    },
+    {
+      "findings": [
+        {
+          "check": "duplicate_prompt",
+          "message": "prompt similarity 1.00 with SYN-ITEM-0067",
+          "severity": "block"
+        }
+      ],
+      "generator_id": "gen-delta",
+      "item_id": "SYN-ITEM-0086",
+      "verdict": "block"
+    },
+    {
+      "findings": [
+        {
+          "check": "distractor_length_outlier",
+          "message": "correct answer is longest (90 chars vs mean distractor 27.0)",
+          "severity": "warn"
+        }
+      ],
+      "generator_id": "gen-bravo",
+      "item_id": "SYN-ITEM-0095",
+      "verdict": "pass"
+    },
+    {
+      "findings": [
+        {
+          "check": "unknown_skill",
+          "message": "skill 's05' not in skill graph",
+          "severity": "block"
+        }
+      ],
+      "generator_id": "gen-delta",
+      "item_id": "SYN-ITEM-0097",
+      "verdict": "block"
+    },
+    {
+      "findings": [
+        {
+          "check": "prerequisite_order_violation",
+          "message": "unit 1 is not after prerequisite(s) S03",
+          "severity": "block"
+        }
+      ],
+      "generator_id": "gen-charlie",
+      "item_id": "SYN-ITEM-0102",
+      "verdict": "block"
+    },
+    {
+      "findings": [
+        {
+          "check": "distractor_length_outlier",
+          "message": "correct answer is longest (95 chars vs mean distractor 26.3)",
+          "severity": "warn"
+        }
+      ],
+      "generator_id": "gen-charlie",
+      "item_id": "SYN-ITEM-0108",
+      "verdict": "pass"
+    },
+    {
+      "findings": [
+        {
+          "check": "unknown_skill",
+          "message": "skill 'S00' not in skill graph",
+          "severity": "block"
+        }
+      ],
+      "generator_id": "gen-delta",
+      "item_id": "SYN-ITEM-0109",
+      "verdict": "block"
+    },
+    {
+      "findings": [
+        {
+          "check": "unknown_skill",
+          "message": "skill 'S13' not in skill graph",
+          "severity": "block"
+        }
+      ],
+      "generator_id": "gen-bravo",
+      "item_id": "SYN-ITEM-0110",
+      "verdict": "block"
+    },
+    {
+      "findings": [
+        {
+          "check": "distractor_length_outlier",
+          "message": "correct answer is longest (96 chars vs mean distractor 28.3)",
+          "severity": "warn"
+        }
+      ],
+      "generator_id": "gen-charlie",
+      "item_id": "SYN-ITEM-0113",
+      "verdict": "pass"
+    },
+    {
+      "findings": [
+        {
+          "check": "duplicate_prompt",
+          "message": "prompt similarity 1.00 with SYN-ITEM-0063",
+          "severity": "block"
+        }
+      ],
+      "generator_id": "gen-bravo",
+      "item_id": "SYN-ITEM-0117",
+      "verdict": "block"
+    },
+    {
+      "findings": [
+        {
+          "check": "answer_key_not_in_choices",
+          "message": "answer key 'It reveals a hidden' not among choices",
+          "severity": "block"
+        }
+      ],
+      "generator_id": "gen-charlie",
+      "item_id": "SYN-ITEM-0119",
+      "verdict": "block"
+    },
+    {
+      "findings": [
+        {
+          "check": "prerequisite_order_violation",
+          "message": "unit 7 is not after prerequisite(s) S10",
+          "severity": "block"
+        }
+      ],
+      "generator_id": "gen-charlie",
+      "item_id": "SYN-ITEM-0122",
+      "verdict": "block"
+    },
+    {
+      "findings": [
+        {
+          "check": "distractor_length_outlier",
+          "message": "correct answer is longest (96 chars vs mean distractor 26.0)",
+          "severity": "warn"
+        }
+      ],
+      "generator_id": "gen-delta",
+      "item_id": "SYN-ITEM-0123",
+      "verdict": "pass"
+    },
+    {
+      "findings": [
+        {
+          "check": "answer_key_not_in_choices",
+          "message": "answer key 'All of the above' not among choices",
+          "severity": "block"
+        }
+      ],
+      "generator_id": "gen-alpha",
+      "item_id": "SYN-ITEM-0125",
+      "verdict": "block"
+    },
+    {
+      "findings": [
+        {
+          "check": "duplicate_prompt",
+          "message": "prompt similarity 0.95 with SYN-ITEM-0037",
+          "severity": "block"
+        }
+      ],
+      "generator_id": "gen-bravo",
+      "item_id": "SYN-ITEM-0128",
+      "verdict": "block"
+    },
+    {
+      "findings": [
+        {
+          "check": "reading_level_outlier",
+          "message": "reading proxy 28.5 > limit 16.0",
+          "severity": "warn"
+        }
+      ],
+      "generator_id": "gen-delta",
+      "item_id": "SYN-ITEM-0140",
+      "verdict": "pass"
+    },
+    {
+      "findings": [
+        {
+          "check": "unknown_skill",
+          "message": "skill 'ELA-THEME-v2' not in skill graph",
+          "severity": "block"
+        }
+      ],
+      "generator_id": "gen-bravo",
+      "item_id": "SYN-ITEM-0141",
+      "verdict": "block"
+    },
+    {
+      "findings": [
+        {
+          "check": "prerequisite_order_violation",
+          "message": "unit 7 is not after prerequisite(s) S10",
+          "severity": "block"
+        }
+      ],
+      "generator_id": "gen-bravo",
+      "item_id": "SYN-ITEM-0142",
+      "verdict": "block"
+    },
+    {
+      "findings": [
+        {
+          "check": "duplicate_choices",
+          "message": "choices repeat after normalization",
+          "severity": "block"
+        }
+      ],
+      "generator_id": "gen-charlie",
+      "item_id": "SYN-ITEM-0143",
+      "verdict": "block"
+    },
+    {
+      "findings": [
+        {
+          "check": "duplicate_prompt",
+          "message": "prompt similarity 0.95 with SYN-ITEM-0014",
+          "severity": "block"
+        }
+      ],
+      "generator_id": "gen-delta",
+      "item_id": "SYN-ITEM-0144",
+      "verdict": "block"
+    },
+    {
+      "findings": [
+        {
+          "check": "prerequisite_order_violation",
+          "message": "unit 6 is not after prerequisite(s) S11,S08",
+          "severity": "block"
+        }
+      ],
+      "generator_id": "gen-bravo",
+      "item_id": "SYN-ITEM-0149",
+      "verdict": "block"
+    },
+    {
+      "findings": [
+        {
+          "check": "duplicate_prompt",
+          "message": "prompt similarity 0.95 with SYN-ITEM-0000",
+          "severity": "block"
+        }
+      ],
+      "generator_id": "gen-bravo",
+      "item_id": "SYN-ITEM-0154",
+      "verdict": "block"
+    },
+    {
+      "findings": [
+        {
+          "check": "reading_level_outlier",
+          "message": "reading proxy 30.7 > limit 18.0",
+          "severity": "warn"
+        }
+      ],
+      "generator_id": "gen-alpha",
+      "item_id": "SYN-ITEM-0156",
+      "verdict": "pass"
+    },
+    {
+      "findings": [
+        {
+          "check": "missing_explanation",
+          "message": "no explanation for the answer key",
+          "severity": "warn"
+        }
+      ],
+      "generator_id": "gen-alpha",
+      "item_id": "SYN-ITEM-0158",
+      "verdict": "pass"
+    },
+    {
+      "findings": [
+        {
+          "check": "answer_key_not_in_choices",
+          "message": "answer key 'It hints at a later' not among choices",
+          "severity": "block"
+        }
+      ],
+      "generator_id": "gen-delta",
+      "item_id": "SYN-ITEM-0166",
+      "verdict": "block"
+    },
+    {
+      "findings": [
+        {
+          "check": "distractor_length_outlier",
+          "message": "correct answer is longest (94 chars vs mean distractor 27.3)",
+          "severity": "warn"
+        }
+      ],
+      "generator_id": "gen-bravo",
+      "item_id": "SYN-ITEM-0170",
+      "verdict": "pass"
+    },
+    {
+      "findings": [
+        {
+          "check": "duplicate_choices",
+          "message": "choices repeat after normalization",
+          "severity": "block"
+        }
+      ],
+      "generator_id": "gen-delta",
+      "item_id": "SYN-ITEM-0171",
+      "verdict": "block"
+    },
+    {
+      "findings": [
+        {
+          "check": "answer_key_not_in_choices",
+          "message": "answer key 'All of the above' not among choices",
+          "severity": "block"
+        }
+      ],
+      "generator_id": "gen-delta",
+      "item_id": "SYN-ITEM-0179",
+      "verdict": "block"
+    },
+    {
+      "findings": [
+        {
+          "check": "duplicate_choices",
+          "message": "choices repeat after normalization",
+          "severity": "block"
+        }
+      ],
+      "generator_id": "gen-delta",
+      "item_id": "SYN-ITEM-0180",
+      "verdict": "block"
+    },
+    {
+      "findings": [
+        {
+          "check": "prerequisite_order_violation",
+          "message": "unit 2 is not after prerequisite(s) S11,S08",
+          "severity": "block"
+        }
+      ],
+      "generator_id": "gen-bravo",
+      "item_id": "SYN-ITEM-0189",
+      "verdict": "block"
+    },
+    {
+      "findings": [
+        {
+          "check": "duplicate_choices",
+          "message": "choices repeat after normalization",
+          "severity": "block"
+        }
+      ],
+      "generator_id": "gen-delta",
+      "item_id": "SYN-ITEM-0190",
+      "verdict": "block"
+    },
+    {
+      "findings": [
+        {
+          "check": "missing_explanation",
+          "message": "no explanation for the answer key",
+          "severity": "warn"
+        }
+      ],
+      "generator_id": "gen-bravo",
+      "item_id": "SYN-ITEM-0191",
+      "verdict": "pass"
+    },
+    {
+      "findings": [
+        {
+          "check": "missing_explanation",
+          "message": "no explanation for the answer key",
+          "severity": "warn"
+        }
+      ],
+      "generator_id": "gen-charlie",
+      "item_id": "SYN-ITEM-0194",
+      "verdict": "pass"
+    },
+    {
+      "findings": [
+        {
+          "check": "prerequisite_order_violation",
+          "message": "unit 3 is not after prerequisite(s) S05",
+          "severity": "block"
+        }
+      ],
+      "generator_id": "gen-alpha",
+      "item_id": "SYN-ITEM-0202",
+      "verdict": "block"
+    },
+    {
+      "findings": [
+        {
+          "check": "duplicate_choices",
+          "message": "choices repeat after normalization",
+          "severity": "block"
+        }
+      ],
+      "generator_id": "gen-delta",
+      "item_id": "SYN-ITEM-0205",
+      "verdict": "block"
+    },
+    {
+      "findings": [
+        {
+          "check": "duplicate_prompt",
+          "message": "prompt similarity 1.00 with SYN-ITEM-0056",
+          "severity": "block"
+        }
+      ],
+      "generator_id": "gen-bravo",
+      "item_id": "SYN-ITEM-0208",
+      "verdict": "block"
+    },
+    {
+      "findings": [
+        {
+          "check": "distractor_length_outlier",
+          "message": "correct answer is longest (90 chars vs mean distractor 28.7)",
+          "severity": "warn"
+        }
+      ],
+      "generator_id": "gen-delta",
+      "item_id": "SYN-ITEM-0216",
+      "verdict": "pass"
+    },
+    {
+      "findings": [
+        {
+          "check": "duplicate_prompt",
+          "message": "prompt similarity 1.00 with SYN-ITEM-0045",
+          "severity": "block"
+        }
+      ],
+      "generator_id": "gen-bravo",
+      "item_id": "SYN-ITEM-0221",
+      "verdict": "block"
+    },
+    {
+      "findings": [
+        {
+          "check": "reading_level_outlier",
+          "message": "reading proxy 30.7 > limit 24.0",
+          "severity": "warn"
+        }
+      ],
+      "generator_id": "gen-charlie",
+      "item_id": "SYN-ITEM-0222",
+      "verdict": "pass"
+    },
+    {
+      "findings": [
+        {
+          "check": "reading_level_outlier",
+          "message": "reading proxy 29.7 > limit 22.0",
+          "severity": "warn"
+        }
+      ],
+      "generator_id": "gen-alpha",
+      "item_id": "SYN-ITEM-0228",
+      "verdict": "pass"
+    },
+    {
+      "findings": [
+        {
+          "check": "reading_level_outlier",
+          "message": "reading proxy 30.1 > limit 18.0",
+          "severity": "warn"
+        }
+      ],
+      "generator_id": "gen-bravo",
+      "item_id": "SYN-ITEM-0230",
+      "verdict": "pass"
+    },
+    {
+      "findings": [
+        {
+          "check": "reading_level_outlier",
+          "message": "reading proxy 29.5 > limit 19.0",
+          "severity": "warn"
+        }
+      ],
+      "generator_id": "gen-alpha",
+      "item_id": "SYN-ITEM-0231",
+      "verdict": "pass"
+    }
+  ],
+  "gate": {
+    "block_rate": 0.15,
+    "detected_counts": {
+      "answer_key_not_in_choices": 7,
+      "distractor_length_outlier": 10,
+      "duplicate_choices": 7,
+      "duplicate_prompt": 9,
+      "missing_explanation": 10,
+      "prerequisite_order_violation": 7,
+      "reading_level_outlier": 7,
+      "unknown_skill": 6
+    },
+    "n_block": 36,
+    "n_items": 240,
+    "n_pass": 204,
+    "n_with_warnings_only": 27,
+    "per_generator": {
+      "gen-alpha": {
+        "block_rate": 0.0286,
+        "blocked": 2,
+        "flag_rate": 0.1143,
+        "flagged": 8,
+        "items": 70
+      },
+      "gen-bravo": {
+        "block_rate": 0.1765,
+        "blocked": 12,
+        "flag_rate": 0.2794,
+        "flagged": 19,
+        "items": 68
+      },
+      "gen-charlie": {
+        "block_rate": 0.1702,
+        "blocked": 8,
+        "flag_rate": 0.3191,
+        "flagged": 15,
+        "items": 47
+      },
+      "gen-delta": {
+        "block_rate": 0.2545,
+        "blocked": 14,
+        "flag_rate": 0.3818,
+        "flagged": 21,
+        "items": 55
+      }
+    },
+    "severity": {
+      "answer_key_not_in_choices": "block",
+      "distractor_length_outlier": "warn",
+      "duplicate_choices": "block",
+      "duplicate_prompt": "block",
+      "missing_explanation": "warn",
+      "prerequisite_order_violation": "block",
+      "reading_level_outlier": "warn",
+      "unknown_skill": "block"
+    }
+  },
+  "gate_vs_ground_truth": {
+    "block_level": {
+      "fn": 3,
+      "fp": 0,
+      "precision": 1.0,
+      "recall": 0.9231,
+      "tp": 36
+    },
+    "classes_with_misses": {
+      "duplicate_prompt": 3
+    },
+    "item_level_any_finding": {
+      "fn": 3,
+      "fp": 0,
+      "precision": 1.0,
+      "recall": 0.9545,
+      "tp": 63
+    },
+    "missed_items": [
+      {
+        "defect": "duplicate_prompt",
+        "item_id": "SYN-ITEM-0165",
+        "subtype": "paraphrase"
+      },
+      {
+        "defect": "duplicate_prompt",
+        "item_id": "SYN-ITEM-0201",
+        "subtype": "paraphrase"
+      },
+      {
+        "defect": "duplicate_prompt",
+        "item_id": "SYN-ITEM-0203",
+        "subtype": "paraphrase"
+      }
+    ],
+    "per_class": {
+      "answer_key_not_in_choices": {
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 7
+      },
+      "distractor_length_outlier": {
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 10
+      },
+      "duplicate_choices": {
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 7
+      },
+      "duplicate_prompt": {
+        "fn": 3,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 0.75,
+        "tp": 9
+      },
+      "missing_explanation": {
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 10
+      },
+      "prerequisite_order_violation": {
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 7
+      },
+      "reading_level_outlier": {
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 7
+      },
+      "unknown_skill": {
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 6
+      }
+    }
+  },
+  "headline": {
+    "block_precision": 1.0,
+    "block_rate": 0.15,
+    "block_recall": 0.9231,
+    "blocked": 36,
+    "classes_with_misses": {
+      "duplicate_prompt": 3
+    },
+    "item_level_precision": 1.0,
+    "item_level_recall": 0.9545,
+    "items": 240,
+    "mastery90_false_hold_rate": 0.0,
+    "mastery90_false_pass_rate": 0.3627,
+    "planted_defect_items": 66,
+    "recommended_threshold_pct": 95,
+    "warn_only": 27
+  },
+  "mastery": {
+    "mastery_cutoff_p_correct": 0.85,
+    "max_attempts": 30,
+    "min_attempts": 10,
+    "n_students": 600,
+    "recommendation": {
+      "cost": 0.37,
+      "cost_formula": "2.0*false_pass_rate + 1.0*false_hold_rate",
+      "costs": {
+        "70": 1.6602,
+        "80": 1.3006,
+        "90": 0.7254,
+        "95": 0.37
+      },
+      "lowest_threshold_with_false_pass_le_5_pct": null,
+      "recommended_threshold_pct": 95
+    },
+    "sweep": [
+      {
+        "false_hold": 0,
+        "false_hold_rate": 0.0,
+        "false_pass": 254,
+        "false_pass_rate": 0.8301,
+        "mean_attempts_to_advance": 11.57,
+        "min_correct_in_window": 7,
+        "n_not_mastered": 306,
+        "n_true_mastery": 294,
+        "threshold_pct": 70,
+        "true_hold": 52,
+        "true_pass": 294
+      },
+      {
+        "false_hold": 0,
+        "false_hold_rate": 0.0,
+        "false_pass": 199,
+        "false_pass_rate": 0.6503,
+        "mean_attempts_to_advance": 12.25,
+        "min_correct_in_window": 8,
+        "n_not_mastered": 306,
+        "n_true_mastery": 294,
+        "threshold_pct": 80,
+        "true_hold": 107,
+        "true_pass": 294
+      },
+      {
+        "false_hold": 0,
+        "false_hold_rate": 0.0,
+        "false_pass": 111,
+        "false_pass_rate": 0.3627,
+        "mean_attempts_to_advance": 12.63,
+        "min_correct_in_window": 9,
+        "n_not_mastered": 306,
+        "n_true_mastery": 294,
+        "threshold_pct": 90,
+        "true_hold": 195,
+        "true_pass": 294
+      },
+      {
+        "false_hold": 30,
+        "false_hold_rate": 0.102,
+        "false_pass": 41,
+        "false_pass_rate": 0.134,
+        "mean_attempts_to_advance": 14.95,
+        "min_correct_in_window": 10,
+        "n_not_mastered": 306,
+        "n_true_mastery": 294,
+        "threshold_pct": 95,
+        "true_hold": 265,
+        "true_pass": 264
+      }
+    ],
+    "window": 10
+  },
+  "report_hash": "feb5d177892a3c669a1ae0c67aa2d37783e6749d0a5e1a374cd6680db857a65e",
+  "seed": 42,
+  "synthetic": true
+}
